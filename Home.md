@@ -76,5 +76,5 @@ And result:
 Good optimization of the program done. Percentage time on this part of the program reduced from 96.15% to 81.82%.
 Then I testing this optimization using _<windows.h>_ and got numbers: 
 * 4.38sec with C function
-* 2.6 sec with insert asm
-* 2.3 sec with asm function
+* 2.6sec with insert asm
+* 2.3sec with asm function
