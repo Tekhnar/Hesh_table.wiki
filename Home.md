@@ -13,14 +13,14 @@ _//For the future I advise you to use others profiler.//_
 ## Correction
 This means the longest function is search.
 I replace:
-```
+```сpp
 if (((element<T>*)temp_point)->data_ == value){
 	return (element<T>*) temp_point;
 }
 temp_point = ((element<T>*)temp_point)->next_;
 ```
 to assembly insert
-```
+```asm
 asm(    ".intel_syntax noprefix\n\t"
 	"cmp dword ptr [%0], %1\n\t"
 	"jne .l1\n\t"
@@ -46,11 +46,11 @@ Already 87.5% from all time of the program.
 
 Then I replace search function on asm function.
 Declared asm function in c++ code:
-```
+```cpp
 extern "C" void* searchByValueAsm (void*, unsigned int, long long);
 ```
 asm_func.asm
-```
+```asm
 section .text
 	global searchByValueAsm
 searchByValueAsm:
